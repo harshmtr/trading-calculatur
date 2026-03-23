@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Trading Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>📊 Trading Calculator</h2>
+
+    <input type="number" id="buy" placeholder="Buy Volume">
+    <input type="number" id="sell" placeholder="Sell Volume">
+    <input type="number" id="stoch" placeholder="Stochastic %K">
+
+    <select id="fibo">
+        <option value="0.236">0.236 (Weak)</option>
+        <option value="0.382">0.382 (Weak)</option>
+        <option value="0.5">0.5 (Neutral)</option>
+        <option value="0.618">0.618 (Golden Zone)</option>
+        <option value="0.786">0.786 (Golden Zone)</option>
+    </select>
+
+    <button onclick="calculate()">Calculate</button>
+
+    <p id="fiboLabel"></p>
+    <h3 id="decision"></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: none;
+    background: #0f172a;
+    color: white;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 10px;
+    background: #22c55e;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+/* Decision colors */
+.buy { color: #22c55e; }
+.sell { color: #ef4444; }
+.wait { color: #94a3b8; }
+
+/* Fibonacci styling */
+option[value="0.236"],
+option[value="0.382"] {
+    background: #1e3a8a;
+}
+
+option[value="0.5"] {
+    background: #facc15;
+    color: black;
+}
+
+option[value="0.618"],
+option[value="0.786"] {
+    background: #dc2626;
+}
+
+/* Label */
+#fiboLabel {
+    margin-top: 10px;
+    font-size: 14px;
+}
